@@ -6,7 +6,7 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    base: '/mathsmayhem/',
+    base: '/MathsMayhem/',
     plugins: [
       react(),
       tailwindcss(),
